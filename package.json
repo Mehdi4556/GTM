@@ -1,0 +1,26 @@
+{
+  "name": "gtm-infra",
+  "version": "1.0.0",
+  "description": "Production-ready GTM lead enrichment infrastructure for outbound",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "db:init": "node src/db.js",
+    "test": "node --test"
+  },
+  "keywords": ["gtm", "lead-enrichment", "outbound", "sales"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.13.6",
+    "csv-parser": "^3.2.0",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "express-rate-limit": "^7.5.0",
+    "joi": "^17.13.3",
+    "p-limit": "^4.0.0",
+    "pg": "^8.20.0",
+    "winston": "^3.17.0"
+  }
+}
